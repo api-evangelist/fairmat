@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fairmat is a reg‑tech company founded in 2008 that provides software solutions to automate and simplify regulatory processes for financial institutions. Their platform supports the generation and maintenance of Key Information Documents (KIDs) for PRIIPs, document management for UCITS, insurance‑linked products, and other investment documentation across multiple EU languages. Fairmat serves banks, insurers, asset managers and other market participants, offering tools for pricing, risk management, compliance and reporting, with a focus on transparency and regulatory adherence.
+Fairmat is a reg‑tech company based in Italy that provides software solutions for regulatory document generation, risk management and compliance automation. Since 2008 its platform supports the creation of Key Information Documents (KIDs) for PRIIPs, document management for insurance‑linked products, and a suite of tools for financial institutions to meet EU regulatory requirements. Fairmat’s products are used by banks, asset managers and insurers across Europe to streamline reporting, ensure data quality and reduce time‑to‑market for complex financial products.
 
-**Areas:** Company · RegTech · Financial Services · Compliance · Documentation
+**Areas:** RegTech · Financial Services · Compliance · Document Generation · Italy
 
 ## Fairmat on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Fairmat is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [Fairmat API](https://apis.io/apis/fairmat/fairmat-api/) — API documentation referenced from the Fairmat website, but no OpenAPI spec was found.
+- [Fairmat API](https://apis.io/apis/fairmat/fairmat-api/) — Fairmat provides reg‑tech APIs for document generation and compliance automation, but no public machine‑readable contract was found.
 
 ### Published properties
 
@@ -92,13 +92,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.fairmat.com/)
 - [Documentation](https://www.fairmat.com/en/)
-- [Support](https://www.fairmat.com/en/contatti/)
 - [Privacy policy](https://www.fairmat.com/en/privacy-policy/)
 - [GitHub](https://github.com/fairmat)
 
 ## API Evangelist rating
 
-**Kin Score 13.8** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 12.9** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -106,7 +105,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 21.4 |
+| Developer ergonomics | 16.7 |
 | Access clarity | 8.5 |
 
 **Agent readiness 3.0** — human-only
